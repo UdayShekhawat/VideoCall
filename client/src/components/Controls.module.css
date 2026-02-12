@@ -1,0 +1,57 @@
+.bar {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px;
+  background: #16162a;
+  border-top: 1px solid #2a2a4a;
+}
+
+.button {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 8px;
+  background: #2a2a4a;
+  color: #e0e0e0;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.button:hover:not(:disabled) {
+  background: #3a3a5a;
+  transform: translateY(-1px);
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.off {
+  background: #e74c3c44;
+  color: #e74c3c;
+}
+
+.off:hover:not(:disabled) {
+  background: #e74c3c66;
+}
+
+.active {
+  background: #27ae6066;
+  color: #2ecc71;
+}
+
+.active:hover:not(:disabled) {
+  background: #27ae6088;
+}
+
+.leave {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.leave:hover {
+  background: #c0392b;
+}
